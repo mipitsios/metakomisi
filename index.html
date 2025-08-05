@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Υπολογισμός Μεταφοράς</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        .section {
+            background: #fff;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin: 8px 0 4px;
+        }
+        input[type="number"] {
+            width: 80px;
+            padding: 6px;
+            margin-bottom: 10px;
+        }
+        #result {
+            font-size: 1.2em;
+            text-align: center;
+            margin-top: 20px;
+        }
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            font-size: 1em;
+            background: #0077cc;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #005fa3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Υπολογισμός Κόστους Μεταφοράς</h1>
+    <form id="form">
+<div class="section"><h2>Σαλόνι</h2>
+        <label for="Καναπές_3θέσιος">Καναπές 3θέσιος</label>
+        <input type="number" id="Καναπές_3θέσιος" name="Καναπές_3θέσιος" min="0" value="0">
+        
+        <label for="Καναπές_2θέσιος">Καναπές 2θέσιος</label>
+        <input type="number" id="Καναπές_2θέσιος" name="Καναπές_2θέσιος" min="0" value="0">
+        
+        <label for="Πολυθρόνα">Πολυθρόνα</label>
+        <input type="number" id="Πολυθρόνα" name="Πολυθρόνα" min="0" value="0">
+        
+        <label for="Τραπεζάκια">Τραπεζάκια</label>
+        <input type="number" id="Τραπεζάκια" name="Τραπεζάκια" min="0" value="0">
+        
+        <label for="Έπιπλο_TV">Έπιπλο TV</label>
+        <input type="number" id="Έπιπλο_TV" name="Έπιπλο_TV" min="0" value="0">
+        
+        <label for="Τηλεόραση">Τηλεόραση</label>
+        <input type="number" id="Τηλεόραση" name="Τηλεόραση" min="0" value="0">
+        
+        <label for="Πορτ_μαντώ">Πορτ μαντώ</label>
+        <input type="number" id="Πορτ_μαντώ" name="Πορτ_μαντώ" min="0" value="0">
+        
+        <label for="Σεκρετέρ">Σεκρετέρ</label>
+        <input type="number" id="Σεκρετέρ" name="Σεκρετέρ" min="0" value="0">
+        
+        <label for="Φωτιστικά_Δαπέδου">Φωτιστικά Δαπέδου</label>
+        <input type="number" id="Φωτιστικά_Δαπέδου" name="Φωτιστικά_Δαπέδου" min="0" value="0">
+        
+        <label for="Στερεοφωνικά">Στερεοφωνικά</label>
+        <input type="number" id="Στερεοφωνικά" name="Στερεοφωνικά" min="0" value="0">
+        
+        <label for="Έπιπλο_Στερεοφ">Έπιπλο Στερεοφ.</label>
+        <input type="number" id="Έπιπλο_Στερεοφ" name="Έπιπλο_Στερεοφ" min="0" value="0">
+        
+        <label for="AC">A/C</label>
+        <input type="number" id="AC" name="AC" min="0" value="0">
+        </div><div class="section"><h2>Τραπεζαρία</h2>
+        <label for="Σύνθετο">Σύνθετο</label>
+        <input type="number" id="Σύνθετο" name="Σύνθετο" min="0" value="0">
+        
+        <label for="Μπουφές">Μπουφές</label>
+        <input type="number" id="Μπουφές" name="Μπουφές" min="0" value="0">
+        
+        <label for="Βιτρίνα">Βιτρίνα</label>
+        <input type="number" id="Βιτρίνα" name="Βιτρίνα" min="0" value="0">
+        
+        <label for="Μπάρ">Μπάρ</label>
+        <input type="number" id="Μπάρ" name="Μπάρ" min="0" value="0">
+        
+        <label for="Πιάνο">Πιάνο</label>
+        <input type="number" id="Πιάνο" name="Πιάνο" min="0" value="0">
+        
+        <label for="Τραπεζαρία">Τραπεζαρία</label>
+        <input type="number" id="Τραπεζαρία" name="Τραπεζαρία" min="0" value="0">
+        
+        <label for="Καρέκλες">Καρέκλες</label>
+        <input type="number" id="Καρέκλες" name="Καρέκλες" min="0" value="0">
+        
+        <label for="Χαλιά">Χαλιά</label>
+        <input type="number" id="Χαλιά" name="Χαλιά" min="0" value="0">
+        
+        <label for="Φωτιστικά">Φωτιστικά</label>
+        <input type="number" id="Φωτιστικά" name="Φωτιστικά" min="0" value="0">
+        
+        <label for="Πίνακες">Πίνακες</label>
+        <input type="number" id="Πίνακες" name="Πίνακες" min="0" value="0">
+        
+        <label for="Καθρέπτες">Καθρέπτες</label>
+        <input type="number" id="Καθρέπτες" name="Καθρέπτες" min="0" value="0">
+        
+        <label for="AC">A/C</label>
+        <input type="number" id="AC" name="AC" min="0" value="0">
+        </div><div class="section"><h2>Κρεβατοκάμαρα</h2>
+        <label for="Κρεβάτι_διπλό">Κρεβάτι διπλό</label>
+        <input type="number" id="Κρεβάτι_διπλό" name="Κρεβάτι_διπλό" min="0" value="0">
+        
+        <label for="Κομοδίνα">Κομοδίνα</label>
+        <input type="number" id="Κομοδίνα" name="Κομοδίνα" min="0" value="0">
+        
+        <label for="Τουαλέτα">Τουαλέτα</label>
+        <input type="number" id="Τουαλέτα" name="Τουαλέτα" min="0" value="0">
+        
+        <label for="Σιφινιέρα">Σιφινιέρα</label>
+        <input type="number" id="Σιφινιέρα" name="Σιφινιέρα" min="0" value="0">
+        
+        <label for="Κούνια">Κούνια</label>
+        <input type="number" id="Κούνια" name="Κούνια" min="0" value="0">
+        
+        <label for="Μπαούλο">Μπαούλο</label>
+        <input type="number" id="Μπαούλο" name="Μπαούλο" min="0" value="0">
+        
+        <label for="Τηλεόραση">Τηλεόραση</label>
+        <input type="number" id="Τηλεόραση" name="Τηλεόραση" min="0" value="0">
+        
+        <label for="Ραπτομηχανή">Ραπτομηχανή</label>
+        <input type="number" id="Ραπτομηχανή" name="Ραπτομηχανή" min="0" value="0">
+        
+        <label for="Ντουλάπα">Ντουλάπα</label>
+        <input type="number" id="Ντουλάπα" name="Ντουλάπα" min="0" value="0">
+        
+        <label for="AC">A/C</label>
+        <input type="number" id="AC" name="AC" min="0" value="0">
+        </div><div class="section"><h2>Παιδικό</h2>
+        <label for="Κρεβάτι_μονό">Κρεβάτι μονό</label>
+        <input type="number" id="Κρεβάτι_μονό" name="Κρεβάτι_μονό" min="0" value="0">
+        
+        <label for="Κομοδίνα">Κομοδίνα</label>
+        <input type="number" id="Κομοδίνα" name="Κομοδίνα" min="0" value="0">
+        
+        <label for="Τουαλέτα">Τουαλέτα</label>
+        <input type="number" id="Τουαλέτα" name="Τουαλέτα" min="0" value="0">
+        
+        <label for="Βιβλιοθήκη">Βιβλιοθήκη</label>
+        <input type="number" id="Βιβλιοθήκη" name="Βιβλιοθήκη" min="0" value="0">
+        
+        <label for="Γραφείο">Γραφείο</label>
+        <input type="number" id="Γραφείο" name="Γραφείο" min="0" value="0">
+        
+        <label for="Καρέκλα">Καρέκλα</label>
+        <input type="number" id="Καρέκλα" name="Καρέκλα" min="0" value="0">
+        
+        <label for="Έπιπλο_HY">Έπιπλο H/Y</label>
+        <input type="number" id="Έπιπλο_HY" name="Έπιπλο_HY" min="0" value="0">
+        
+        <label for="HY">H/Y</label>
+        <input type="number" id="HY" name="HY" min="0" value="0">
+        
+        <label for="Ραφιέρα">Ραφιέρα</label>
+        <input type="number" id="Ραφιέρα" name="Ραφιέρα" min="0" value="0">
+        
+        <label for="Καναπές">Καναπές</label>
+        <input type="number" id="Καναπές" name="Καναπές" min="0" value="0">
+        
+        <label for="AC">A/C</label>
+        <input type="number" id="AC" name="AC" min="0" value="0">
+        </div><div class="section"><h2>Κουζίνα</h2>
+        <label for="Ψυγείο">Ψυγείο</label>
+        <input type="number" id="Ψυγείο" name="Ψυγείο" min="0" value="0">
+        
+        <label for="Κουζίνα">Κουζίνα</label>
+        <input type="number" id="Κουζίνα" name="Κουζίνα" min="0" value="0">
+        
+        <label for="Πλ_πιάτων">Πλ. πιάτων</label>
+        <input type="number" id="Πλ_πιάτων" name="Πλ_πιάτων" min="0" value="0">
+        
+        <label for="Τραπέζι">Τραπέζι</label>
+        <input type="number" id="Τραπέζι" name="Τραπέζι" min="0" value="0">
+        
+        <label for="Καρέκλες">Καρέκλες</label>
+        <input type="number" id="Καρέκλες" name="Καρέκλες" min="0" value="0">
+        
+        <label for="Φουρνάκι">Φουρνάκι</label>
+        <input type="number" id="Φουρνάκι" name="Φουρνάκι" min="0" value="0">
+        
+        <label for="Κουτιά">Κουτιά</label>
+        <input type="number" id="Κουτιά" name="Κουτιά" min="0" value="0">
+        
+        <label for="AC">A/C</label>
+        <input type="number" id="AC" name="AC" min="0" value="0">
+        </div><div class="section"><h2>Μπάνιο</h2>
+        <label for="Πλυντήριο">Πλυντήριο</label>
+        <input type="number" id="Πλυντήριο" name="Πλυντήριο" min="0" value="0">
+        
+        <label for="Στεγνωτήριο">Στεγνωτήριο</label>
+        <input type="number" id="Στεγνωτήριο" name="Στεγνωτήριο" min="0" value="0">
+        
+        <label for="Παπουτσοθήκη">Παπουτσοθήκη</label>
+        <input type="number" id="Παπουτσοθήκη" name="Παπουτσοθήκη" min="0" value="0">
+        
+        <label for="Ντουλάπι">Ντουλάπι</label>
+        <input type="number" id="Ντουλάπι" name="Ντουλάπι" min="0" value="0">
+        
+        <label for="Κουτιά">Κουτιά</label>
+        <input type="number" id="Κουτιά" name="Κουτιά" min="0" value="0">
+        </div><div class="section"><h2>Μπαλκόνι</h2>
+        <label for="Γλάστρες">Γλάστρες</label>
+        <input type="number" id="Γλάστρες" name="Γλάστρες" min="0" value="0">
+        
+        <label for="ΤρΒεράντας">Τρ.Βεράντας</label>
+        <input type="number" id="ΤρΒεράντας" name="ΤρΒεράντας" min="0" value="0">
+        
+        <label for="ΚαρΒεράντας">Καρ.Βεράντας</label>
+        <input type="number" id="ΚαρΒεράντας" name="ΚαρΒεράντας" min="0" value="0">
+        
+        <label for="Κούνια">Κούνια</label>
+        <input type="number" id="Κούνια" name="Κούνια" min="0" value="0">
+        
+        <label for="Ντουλάπες">Ντουλάπες</label>
+        <input type="number" id="Ντουλάπες" name="Ντουλάπες" min="0" value="0">
+        
+        <label for="Καναπές">Καναπές</label>
+        <input type="number" id="Καναπές" name="Καναπές" min="0" value="0">
+        
+        <label for="BBQ">BBQ</label>
+        <input type="number" id="BBQ" name="BBQ" min="0" value="0">
+        
+        <label for="Ποδήλατα">Ποδήλατα</label>
+        <input type="number" id="Ποδήλατα" name="Ποδήλατα" min="0" value="0">
+        
+        <label for="Σκάλα">Σκάλα</label>
+        <input type="number" id="Σκάλα" name="Σκάλα" min="0" value="0">
+        </div><div class="section"><h2>Αποθήκη</h2>
+        <label for="Κουτιά">Κουτιά</label>
+        <input type="number" id="Κουτιά" name="Κουτιά" min="0" value="0">
+        
+        <label for="Βαλίτσες">Βαλίτσες</label>
+        <input type="number" id="Βαλίτσες" name="Βαλίτσες" min="0" value="0">
+        
+        <label for="Ξύλα">Ξύλα</label>
+        <input type="number" id="Ξύλα" name="Ξύλα" min="0" value="0">
+        
+        <label for="ΔιαδρΓυμν">Διαδρ.Γυμν.</label>
+        <input type="number" id="ΔιαδρΓυμν" name="ΔιαδρΓυμν" min="0" value="0">
+        </div><div class="section"><h2>Διάφορα</h2>
+        <label for="Κούτες_Βιβλίων">Κούτες Βιβλίων</label>
+        <input type="number" id="Κούτες_Βιβλίων" name="Κούτες_Βιβλίων" min="0" value="0">
+        
+        <label for="Κούτες_Υαλικών">Κούτες Υαλικών</label>
+        <input type="number" id="Κούτες_Υαλικών" name="Κούτες_Υαλικών" min="0" value="0">
+        
+        <label for="Κούτες_Ρούχων">Κούτες Ρούχων</label>
+        <input type="number" id="Κούτες_Ρούχων" name="Κούτες_Ρούχων" min="0" value="0">
+        
+        <label for="Κουβάδες">Κουβάδες</label>
+        <input type="number" id="Κουβάδες" name="Κουβάδες" min="0" value="0">
+        
+        <label for="Ντουλάπες">Ντουλάπες</label>
+        <input type="number" id="Ντουλάπες" name="Ντουλάπες" min="0" value="0">
+        
+        <label for="Ξυλοκιβώτια">Ξυλοκιβώτια</label>
+        <input type="number" id="Ξυλοκιβώτια" name="Ξυλοκιβώτια" min="0" value="0">
+        </div>
+    <button type="button" onclick="calculateTotal()">Υπολόγισε Κόστος</button>
+    <div id="result">Συνολικό Κόστος: 0€</div>
+    </form>
+
+    <script>
+        function calculateTotal() {
+            const inputs = document.querySelectorAll('input[type="number"]');
+            let total = 0;
+            inputs.forEach(input => {
+                total += parseInt(input.value || 0);
+            });
+            const volume = total; // 1 αντικείμενο = 1 κυβικό μέτρο
+            const cost = volume * 50;
+            document.getElementById("result").innerText = `Συνολικό Κόστος: ${cost}€ (${volume} m³)`;
+        }
+    </script>
+</body>
+</html>
